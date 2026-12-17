@@ -1,0 +1,27 @@
+
+{
+  "name": "God's Love — Planner Devocional",
+  "short_name": "God's Love",
+  "description": "Seu espaço pessoal de fé, oração e estudo da Palavra de Deus.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EAF4FA",
+  "theme_color": "#DCECF5",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
