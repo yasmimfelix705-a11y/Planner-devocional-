@@ -659,3 +659,32 @@ button {
     min-height: 58px;
   }
 }
+
+.page-content {
+  overflow: hidden;
+  touch-action: pan-x;
+}
+
+.page-content textarea {
+  overflow-y: auto;
+}
+
+.page-content .letter-greeting,
+.page-content .letter-signature {
+  color: #789bb4;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+.progress-text,
+.small-note {
+  color: #91a2ae;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+button:disabled {
+  opacity: .35;
+  cursor: default;
+}
