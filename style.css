@@ -415,3 +415,38 @@ input[type="checkbox"] {
     display: none;
   }
 }
+
+/* CAPA COM IMAGEM */
+
+.cover-page {
+  position: relative;
+  min-height: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  background: #EAF4FA;
+  overflow: hidden;
+}
+
+.cover-page::before,
+.cover-page::after {
+  display: none;
+}
+
+.cover-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.cover-button {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  white-space: nowrap;
+}
