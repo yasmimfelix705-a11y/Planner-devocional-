@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf3f8">
+  <meta name="description" content="God's Love — seu caderno devocional digital.">
+  <title>God's Love | Planner Devocional</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="manifest" href="./manifest.json">
+</head>
+<body>
+  <main class="app">
+
+    <header class="topbar">
+      <button id="homeButton" class="text-button">God's Love</button>
+      <span id="currentSection">Meu caderno</span>
+      <button id="backupButton" class="text-button">Backup</button>
+    </header>
+
+    <section id="coverScreen" class="screen cover-screen">
+      <div class="cover-frame">
+        <div class="cover-decoration">✧</div>
+        <p class="cover-small">UM TEMPO COM DEUS</p>
+        <h1>God's Love</h1>
+        <p class="cover-subtitle">Planner devocional</p>
+        <div class="cover-cross">†</div>
+        <button id="openNotebook" class="primary-button">Abrir caderno</button>
+      </div>
+    </section>
+
+    <section id="verseScreen" class="screen paper-screen hidden">
+      <article class="paper verse-paper">
+        <p class="verse-reference">1 João 4:19</p>
+      </article>
+    </section>
+
+    <section id="indexScreen" class="screen paper-screen hidden">
+      <article class="paper index-paper">
+        <div class="paper-heading">
+          <p class="eyebrow">GOD'S LOVE</p>
+          <h2>Meu caderno</h2>
+          <p>Um lugar para registrar minha caminhada com Deus.</p>
+        </div>
+
+        <div class="section-grid">
+          <button class="section-tile" data-section="leituras">
+            <span class="tile-number">01</span>
+            <span class="tile-icon">❧</span>
+            <span>Leituras bíblicas</span>
+          </button>
+          <button class="section-tile" data-section="cartas">
+            <span class="tile-number">02</span>
+            <span class="tile-icon">♡</span>
+            <span>Cartas para Deus</span>
+          </button>
+          <button class="section-tile" data-section="metas">
+            <span class="tile-number">03</span>
+            <span class="tile-icon">✧</span>
+            <span>Metas do mês</span>
+          </button>
+          <button class="section-tile" data-section="jejum">
+            <span class="tile-number">04</span>
+            <span class="tile-icon">❀</span>
+            <span>Jejum</span>
+          </button>
+          <button class="section-tile" data-section="compromissos">
+            <span class="tile-number">05</span>
+            <span class="tile-icon">⌖</span>
+            <span>Compromissos</span>
+          </button>
+          <button class="section-tile" data-section="devocional">
+            <span class="tile-number">06</span>
+            <span class="tile-icon">✎</span>
+            <span>Devocional</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <section id="sectionScreen" class="screen paper-screen hidden">
+      <article class="paper notebook-paper">
+        <div class="section-header">
+          <button id="backToIndex" class="text-button">← Índice</button>
+          <div>
+            <p class="eyebrow">GOD'S LOVE</p>
+            <h2 id="sectionTitle">Devocional</h2>
+          </div>
+          <span class="page-count" id="pageCount">1 / 1</span>
+        </div>
+
+        <div class="page-toolbar">
+          <button id="previousPage" class="tool-button" aria-label="Página anterior">←</button>
+          <button id="nextPage" class="tool-button" aria-label="Próxima página">→</button>
+          <button id="addPage" class="primary-button">+ Nova página</button>
+          <button id="duplicatePage" class="tool-button">Duplicar</button>
+          <button id="deletePage" class="tool-button danger">Excluir</button>
+        </div>
+
+        <div id="pageContent" class="page-content"></div>
+
+        <div class="page-footer">
+          <span>God's Love</span>
+          <span id="saveStatus">Salvo neste dispositivo</span>
+        </div>
+      </article>
+    </section>
+
+    <input id="importBackup" type="file" accept="application/json" hidden>
+    <div id="toast" class="toast" role="status"></div>
+
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
